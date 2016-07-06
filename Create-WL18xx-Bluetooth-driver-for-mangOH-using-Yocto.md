@@ -1,4 +1,3 @@
-
 This Wiki lists the steps for building the WL18xx Bluetooth driver for Yocto linux 
 
 1. Download Legato Distribution Source Package from sierra wireless website: 
@@ -64,3 +63,4 @@ a.	FDT command: ‘fdt yocto_wp85.cwe’
 10.     Download bluetoothUtil app from github.com/mangOH as this will load the driver.
 
 This should complete the driver installation.
+
