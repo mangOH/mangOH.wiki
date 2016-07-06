@@ -6,3 +6,7 @@ This Wiki lists the steps for building the WL18xx Bluetooth driver for Yocto lin
 
 2.	Extract the downloaded Distribution source package:
         Run command: ‘_tar xvjf Legato-Dist-Source-mdm9x15-SWI9X15Y_07.10.04.00.tar.bz2__’`
+
+3.	Disable Legato configuration to build Yocto
+	Run command: ‘_cd yocto_’
+	Run command: ‘_export LEGATO_BUILD=0_’
