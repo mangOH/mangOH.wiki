@@ -50,3 +50,4 @@
 1. Download bluetoothUtil app from http://github.com/mangOH/Demos/BluetoothUtil as this will load the driver.
 
 1. This should complete the driver installation.
+   1. hello
