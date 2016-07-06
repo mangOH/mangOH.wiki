@@ -14,6 +14,7 @@ This Wiki lists the steps for building the WL18xx Bluetooth driver for Yocto lin
 4.     Build Yocto images from source
        a.  Run command: ‘ _make image_bin_’
        b.  Workaround: Ignore step 4.5 if images build successfully in step #4
+
 4.5   Some user may experience compile error while building. You could see build error like this: “not found ‘serf.h’”. If you are this case, below is the workaround to do that:
                  a. Go to directory: ‘cd meta-swi/common/recipes-devtools/’
                 b. create directory: ‘mkdir subversion’
