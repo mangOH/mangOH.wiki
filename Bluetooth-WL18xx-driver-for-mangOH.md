@@ -1,66 +1,51 @@
-
 1. Download Legato Distribution Source Package from sierra wireless website: 
-	[Yocto Source] (Around 3060 mins)
-        The file name is LegatoDistSourcemdm9x15SWI9X15Y_07.10.04.00.tar.bz2
-
-2.	Extract the downloaded Distribution source package:
-    Run command: ‘_tar xvjf LegatoDistSourcemdm9x15SWI9X15Y_07.10.04.00.tar.bz2__’`
-
-3.	Disable Legato configuration to build Yocto
-	Run command: ‘_cd yocto_’
-	Run command: ‘_export LEGATO_BUILD=0_’
-
-4.	Build Yocto images from source
-       Run command: ‘ _make image_bin_’
-       Workaround: Ignore step 4.5 if images build successfully in step #4
-
-4.5   Some user may experience compile error while building. You could see build error like this: “not found ‘serf.h’”. If you are this case, below is the workaround to do that:
-                 Go to directory: ‘cd metaswi/common/recipesdevtools/’
-                 create directory: ‘mkdir subversion’
-                 Put attach file: subversion_1.8.9.bbappend, under directory subversion
-                 The full path would be: yocto/metaswi/common/recipesdevtools//subversion/subversion_1.8.9.bbappend
-                 build Yocto images again: ‘make image_bin’
-
-5.	Set environment under yocto directory, this will get command ‘bitbake’ run:
-a.	Run Command: '_.  ./poky/oeinitbuildenv_'
-
-6.	Build Linux kernel with Bluetooth driver modules support
-	A. Go to directory:_ yocto/build_bin_ (‘cd …/build_bin’)
-	B. Configure kernel with default: 
-	Run command: ‘_bitbake linuxyocto c kernel_configme f_'
-	C. Configure kernel to add BT driver module in Linux configuration
-a.      Run command:  ‘_bitbake linuxyocto –c menuconfig_’
-        Enter ‘Networking Support’
-        Enter  <M> Bluetooth subsystem support
-        <M> RFCOMM protocol support
-        [*] RFCOMM TTY support
-        <M> BNEP protocol support
-        [*]  Multicast filter support
-        [*] Protocol filter support
-        <M> HIDP protocol support 
-	Enter ‘Bluetooth device drivers ’
-	<M> HCI UART driver
-	[*] UART(H4) protocol support          
-	[*] BCSP protocol support
-	[*] Atheros AR300x serial support
-	[*] HCILL protocol support
-	[*] Threewire UART(HS) protocol support
-       Exit and save Bluetooth Linux config
-
-6.a   ReBuild kernel image: ‘bitbake –f  linuxyocto’
-
-7.	Rebuild rootfs filesystem and images
-a.	‘_bitbake –c cleansstate mdm9x15imageminimal_’
-b.	‘_bitbake mdm9x15imageminimal_’
-
-8.	Check new build CWE images: yocto_wp85.cwe
-a.	Go to images directory:  cd build_bin/tmp/deploy/images/swimdm9x15
-
-9.	Reflash new image with Bluetooth driver module support to the target board
-a.	FDT command: ‘fdt yocto_wp85.cwe’
-
-10.     Download bluetoothUtil app from github.com/mangOH as this will load the driver.
+    1. [Yocto Source](http://source.sierrawireless.com/resources/legato/legatolinuxdist/) (Around 3 GB)
+    1. The file name is `LegatoDistSourcemdm9x15SWI9X15Y_07.10.04.00.tar.bz2`
+1. Extract the downloaded Distribution source package:
+    1. Run command: `tar xvjf LegatoDistSourcemdm9x15SWI9X15Y_07.10.04.00.tar.bz2`
+1. Disable Legato configuration to build Yocto
+    1. Run command: `cd yocto`
+    1. Run command: `export LEGATO_BUILD=0`
+1. Build Yocto images from source
+    1. Run command: `make image_bin`
+    1. If you get the error `not found 'serf.h'`, then follow the steps below, otherwise skip to the next step.
+        1. Go to directory: `cd metaswi/common/recipesdevtools/`
+        1. create directory: `mkdir subversion`
+        1. Put attach file: `subversion_1.8.9.bbappend`, under directory `subversion`
+        1. The full path would be: `yocto/metaswi/common/recipesdevtools/subversion/subversion_1.8.9.bbappend`
+        1. build Yocto images again: `make image_bin`
+1. Set environment under yocto directory, this will get command `bitbake` run:
+    1. Run Command: `. ./poky/oeinitbuildenv`
+1. Build Linux kernel with Bluetooth driver modules support
+    1. Go to directory: `yocto/build_bin` (`cd …/build_bin`)
+    1. Configure kernel with default: 
+        1. Run command: `bitbake linuxyocto -c kernel_configme f`
+    1. Configure kernel to add BT driver module in Linux configuration
+        1. Run command:  `bitbake linuxyocto –c menuconfig`
+        1. Enter `Networking Support`
+        1. Enter `<M> Bluetooth subsystem support`
+            * `<M> RFCOMM protocol support`
+            * `[*] RFCOMM TTY support`
+            * `<M> BNEP protocol support`
+            * `[*]  Multicast filter support`
+            * `[*] Protocol filter support`
+            * `<M> HIDP protocol support`
+        1. Enter `Bluetooth device drivers`
+            * `<M> HCI UART driver`
+            * `[*] UART(H4) protocol support`
+            * `[*] BCSP protocol support`
+            * `[*] Atheros AR300x serial support`
+            * `[*] HCILL protocol support`
+            * `[*] Threewire UART(HS) protocol support`
+    1. Exit and save Bluetooth Linux config
+    1. Rebuild kernel image: `bitbake –f  linuxyocto`
+1. Rebuild rootfs filesystem and images
+    1. `bitbake –c cleansstate mdm9x15imageminimal`
+    1. `bitbake mdm9x15imageminimal`
+1. Check new build CWE images: yocto_wp85.cwe
+    1. Go to images directory:  `cd build_bin/tmp/deploy/images/swimdm9x15`
+1. Reflash new image with Bluetooth driver module support to the target board
+    1. FDT command: `fdt yocto_wp85.cwe`
+1. Download bluetoothUtil app from http://github.com/mangOH/Demos/BluetoothUtil as this will load the driver.
 
 This should complete the driver installation.
-
-
