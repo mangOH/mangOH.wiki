@@ -1,7 +1,7 @@
 1. Download Legato Distribution Source Package from sierra wireless website: 
     1. [Yocto Source](http://source.sierrawireless.com/resources/legato/legatolinuxdist/) (Around 3 GB)
     1. The file name is `LegatoDistSourcemdm9x15SWI9X15Y_07.10.04.00.tar.bz2`
-    1. hellow
+    
 1. Extract the downloaded Distribution source package:
     1. Run command: `tar xvjf LegatoDistSourcemdm9x15SWI9X15Y_07.10.04.00.tar.bz2`
 1. Disable Legato configuration to build Yocto
@@ -49,4 +49,4 @@
     1. FDT command: `fdt yocto_wp85.cwe`
 1. Download bluetoothUtil app from http://github.com/mangOH/Demos/BluetoothUtil as this will load the driver.
 
-This should complete the driver installation.
+1. This should complete the driver installation.
