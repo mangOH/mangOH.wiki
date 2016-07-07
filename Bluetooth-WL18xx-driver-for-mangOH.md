@@ -46,7 +46,7 @@
     1. Go to images directory:  `cd build_bin/tmp/deploy/images/swimdm9x15`
 1. Reflash new image with Bluetooth driver module support to the target board
     1. FDT command: `fdt yocto_wp85.cwe`
-1. Download bluetoothUtil app from http://github.com/mangOH/Demos/BluetoothUtil as this will load the driver.
+1. Download bluetoothUtil app from https://github.com/mangOH/Demos/tree/master/BluetoothUtil as this will load the driver.
 
  This should complete the driver installation.
    
