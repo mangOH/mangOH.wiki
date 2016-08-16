@@ -41,13 +41,15 @@
 1. Reflash new image with CAN driver module support to the target board
     1. FDT command: `fdt yocto_wp85.cwe`
 1. To use on mangOH slot 1 (middle  slot), run the following commands (make sure you have have installed mangOH system from github.com/mangoh prior to this):
-        1. mux 5
-        1. mux 16
-        1. modprobe can
-        1. modprobe can-dev
-        1. modprobe can-raw
-        1. modprobe mcp251x
-        1. ip link set can0 type can bitrate 125000 triple-sampling on
-        1. ifconfig can0 up
+```sh
+mux 5
+mux 16
+modprobe can
+modprobe can-dev
+modprobe can-raw
+modprobe mcp251x
+ip link set can0 type can bitrate 125000 triple-sampling on
+ifconfig can0 up
+```
 
 1. Follow the steps listed for industrial automation on https://github.com/mangOH/Demos if you want to replicate the demo for Innovation Summit 2016. This demo uses Open CAN on top of Socket CAN.
