@@ -32,7 +32,8 @@
           
     1. Exit and save CAN Linux config
     1. Apply patch file canbus_for_board-9615.patch to linux kernel source:
-            * `<M> Microchip MCP251X SPI CAN controllers`
+        * Goto your Yocto kernel directory: `cd kernel`
+        * `patch -p1 < canbus_for_board-9615.patch`
     1. Rebuild kernel image: `bitbake –f linux-yocto`
 1. Rebuild rootfs filesystem and images
     1. `bitbake –c cleansstate mdm9x15-image-minimal`
