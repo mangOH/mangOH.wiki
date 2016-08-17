@@ -54,4 +54,4 @@ modprobe mcp251x
 ip link set can0 type can bitrate 125000 triple-sampling on
 ifconfig can0 up
 ```
-1. Follow the steps listed for industrial automation on 'https://github.com/mangOH/Demos' if you want to replicate the demo for Innovation Summit 2016. This demo uses Open CAN on top of Socket CAN.
+Follow the steps listed for industrial automation on 'https://github.com/mangOH/Demos' if you want to replicate the demo for Innovation Summit 2016. This demo uses Open CAN on top of Socket CAN.
