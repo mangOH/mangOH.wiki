@@ -1,5 +1,6 @@
 1. Download Legato Distribution Source Package from Sierra Wireless website: 
     1. [Yocto Source](http://source.sierrawireless.com/resources/legato/legatolinuxdist/) (Around 3 GB)
+    1. Look for latest Yocto at source.sierrawireless.com as above link maybe out of date
     1. The file name is `Legato-Dist-Source-mdm9x15-SWI9X15Y_07.10.04.00.tar.bz2`
 1. Extract the downloaded Distribution source package:
     1. Run command: `tar -xvjf Legato-Dist-Source-mdm9x15-SWI9X15Y_07.10.04.00.tar.bz2`
