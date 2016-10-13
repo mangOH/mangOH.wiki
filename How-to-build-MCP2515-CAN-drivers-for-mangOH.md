@@ -1,13 +1,8 @@
 1. Download Legato Distribution Source Package from Sierra Wireless website: 
     1. [Yocto Source](http://source.sierrawireless.com/resources/legato/legatolinuxdist/) (Around 3 GB)
-    1. The file name is `Legato-Dist-Source-mdm9x15-SWI9X15Y_07.10.04.00.tar.bz2`
-    1. Look for latest Yocto at source.sierrawireless.com as above link maybe out of date. Tar.bz2 name will be different.
-
-
+    1. The file name is in the form `Legato-Dist-Source-mdm9x15-SWI9X15Y_nn.nn.nn.nn.tar.bz2`
 1. Extract the downloaded Distribution source package:
-    1. Run command: `tar -xvjf Legato-Dist-Source-mdm9x15-SWI9X15Y_07.10.04.00.tar.bz2`
-    1. Look for latest Yocto at source.sierrawireless.com as above link maybe out of date. Tar.bz2 name will be different.
-
+    1. Run command: `tar -xvjf Legato-Dist-Source-mdm9x15-SWI9X15Y_nn.nn.nn.nn.tar.bz2` replacing `nn` with the actual numeric values from the downloaded file.
 1. Disable Legato configuration to build Yocto
     1. Run command: `cd yocto`
     1. Run command: `export LEGATO_BUILD=0`
