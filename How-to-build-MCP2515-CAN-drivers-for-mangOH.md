@@ -31,7 +31,7 @@
           
     1. Exit and save CAN Linux config
     1. Apply patch file canbus_for_board-9615.patch to linux kernel source:
-        * Get patch file from:  `https://github.com/mangOH/Demos/tree/master/KillSwitch/kernel`
+        * Get patch file from:  (https://raw.githubusercontent.com/mangOH/Demos/master/KillSwitch/kernel/canbus_for_board-9615.patch)
         * Goto your Yocto kernel directory on your linux machine: `cd yocto/kernel`
         * `patch -p1 < canbus_for_board-9615.patch`
     1. Rebuild kernel image: `bitbake -f linux-yocto`
