@@ -10,10 +10,10 @@
     1. Run command: `make image_bin`
 1. Set environment under yocto directory, this will get command `bitbake` run:
     1. Run Command: `. ./poky/oe-init-build-env`
-1. Build Linux kernel with Bluetooth driver modules support
+1. Build Linux kernel with CAN driver modules support
     1. Go to directory: `yocto/build_bin` (`cd …/build_bin`)
     1. Configure kernel with default: 
-        1. Run command: `bitbake linux-yocto -c kernel_configme f`
+        1. Run command: `bitbake linux-yocto -c kernel_configme -f`
     1. Configure kernel to add CAN driver module in Linux configuration
         1. Run command:  `bitbake linux-yocto –c menuconfig`
         1. Enter `Networking Support`
