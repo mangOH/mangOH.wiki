@@ -21,7 +21,7 @@
     1. Configure kernel with default: 
         1. Run command: `bitbake linux-yocto -c kernel_configme f`
     1. Configure kernel to add BT driver module in Linux configuration
-        1. Run command:  `bitbake linux-yocto –c menuconfig`
+        1. Run command:  `bitbake linux-yocto -c menuconfig`
         1. Enter `Networking Support`
         1. Enter `<M> Bluetooth subsystem support`
             * `<M> RFCOMM protocol support`
@@ -38,9 +38,9 @@
             * `[*] HCILL protocol support`
             * `[*] Threewire UART(HS) protocol support`
     1. Exit and save Bluetooth Linux config
-    1. Rebuild kernel image: `bitbake –f  linux-yocto`
+    1. Rebuild kernel image: `bitbake -f  linux-yocto`
 1. Rebuild rootfs filesystem and images
-    1. `bitbake –c cleansstate mdm9x15-image-minimal`
+    1. `bitbake -c cleansstate mdm9x15-image-minimal`
     1. `bitbake mdm9x15-image-minimal`
 1. Check new build CWE images: yocto_wp85.cwe
     1. Go to images directory:  `cd build_bin/tmp/deploy/images/swi-mdm9x15`
