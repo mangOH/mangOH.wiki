@@ -22,7 +22,6 @@
             * `<M> Raw CAN Protocol (raw access with CAN-ID filtering)`
             * `<M> Broadcast Manager CAN Protocol (with content filtering)`
             * `<M> CAN Gateway/Router (with netlink configuration)`
-            * `[*] RFCOMM TTY support`
 
          1. Enter `CAN Device Drivers`
             * `<M> Virtual Local CAN Interface (vcan)`
