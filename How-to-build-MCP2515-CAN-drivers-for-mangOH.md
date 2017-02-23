@@ -15,7 +15,7 @@
     1. Configure kernel with default: 
         1. Run command: `bitbake linux-yocto -c kernel_configme -f`
     1. Configure kernel to add CAN driver module in Linux configuration
-        1. Run command:  `bitbake linux-yocto –c menuconfig`
+        1. Run command:  `bitbake linux-yocto -c menuconfig`
         1. Enter `Networking Support`
         1. Enter `<M> CAN subsystem support`
             * `<M> CAN Bus subsystem support`
@@ -35,9 +35,9 @@
         * Get patch file from:  `https://github.com/mangOH/Demos/tree/master/KillSwitch/kernel`
         * Goto your Yocto kernel directory on your linux machine: `cd yocto/kernel`
         * `patch -p1 < canbus_for_board-9615.patch`
-    1. Rebuild kernel image: `bitbake –f linux-yocto`
+    1. Rebuild kernel image: `bitbake -f linux-yocto`
 1. Rebuild rootfs filesystem and images
-    1. `bitbake –c cleansstate mdm9x15-image-minimal`
+    1. `bitbake -c cleansstate mdm9x15-image-minimal`
     1. `bitbake mdm9x15-image-minimal`
 1. Check new build CWE images: yocto_wp85.cwe
     1. Go to images directory:  `cd build_bin/tmp/deploy/images/swi-mdm9x15`
