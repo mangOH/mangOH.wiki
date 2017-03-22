@@ -44,6 +44,10 @@
     1. FDT command: `fdt yocto_wp85.cwe`
 1. To use on mangOH slot 1 (middle  slot), run the following commands (make sure you have have installed mangOH system from github.com/mangoh prior to this):
 ```sh
+echo 7 > /sys/class/gpio/export
+echo out  > /sys/class/gpio/gpio7/direction
+echo 1  > /sys/class/gpio/gpio7/value
+
 mux 5
 mux 16
 modprobe can
