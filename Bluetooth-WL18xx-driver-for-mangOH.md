@@ -19,7 +19,7 @@
 1. Build Linux kernel with Bluetooth driver modules support
     1. Go to directory: `yocto/build_bin` (`cd …/build_bin`)
     1. Configure kernel with default: 
-        1. Run command: `bitbake linux-yocto -c kernel_configme f`
+        1. Run command: `bitbake linux-yocto -c kernel_configme -f`
     1. Configure kernel to add BT driver module in Linux configuration
         1. Run command:  `bitbake linux-yocto -c menuconfig`
         1. Enter `Networking Support`
