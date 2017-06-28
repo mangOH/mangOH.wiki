@@ -1,4 +1,4 @@
-### **Installing Legato and mangOH:**
+## **Installing Legato and mangOH:**
 
 $ sudo apt-get install build-essential \
                        python python-jinja2 python-pkg-resources cmake \
@@ -9,7 +9,7 @@ $ sudo apt-get install build-essential \
                        libcurl4-gnutls-dev zlib1g-dev libbz2-dev \
                        bsdiff libssl-dev autoconf automake
 
-https://source.sierrawireless.com/resources/legato/downloads/
+[https://source.sierrawireless.com/resources/legato/downloads/](https://source.sierrawireless.com/resources/legato/downloads/)
 
 $ sudo apt-get install phablet-tools
 
@@ -24,14 +24,14 @@ $ make --include-dir=$LEGATO_ROOT wp85
 $ app install mangOH_Green.wp85.update 192.168.2.2
 
 
-### **Installing or Updating mangOH Firmware:**
+## **Installing or Updating mangOH Firmware:**
 
 $ swiflash -m WP85XX -i WPx5xx_Release-13.1_GENERIC.spk
 
 
-### **Building Apps:**
+## **Building Apps:**
 
-http://legato.io/legato-docs/latest/basicAppsCreate.html
+[http://legato.io/legato-docs/latest/basicAppsCreate.html](http://legato.io/legato-docs/latest/basicAppsCreate.html)
 
 $ mkapp -t wp85 helloWorld.adef
 
@@ -40,9 +40,9 @@ $ app install helloWorld.wp85.update 192.168.2.2
 https://github.com/mangOH/mangOH/tree/master/samples/tutorials/mangOH_Red
 
 
-### **Building Drivers:**
+## **Building Drivers:**
 
-https://github.com/mangOH/mangOH/wiki/Bluetooth-WL18xx-driver-for-mangOH
+[https://github.com/mangOH/mangOH/wiki/Bluetooth-WL18xx-driver-for-mangOH](https://github.com/mangOH/mangOH/wiki/Bluetooth-WL18xx-driver-for-mangOH)
 
 $ tar -xvjf Legato-Dist-Source-mdm9x15-SWI9X15Y_07.10.04.00.tar.bz2
 
@@ -60,9 +60,10 @@ $ bitbake mdm9x15-image-minimal
 
 $ cd build_bin/tmp/deploy/images/swi-mdm9x15
 
-https://github.com/mangOH/Demos/tree/master/BluetoothUtil
+[https://github.com/mangOH/Demos/tree/master/BluetoothUtil](https://github.com/mangOH/Demos/tree/master/BluetoothUtil)
 
-### **Connecting to Wireless Network:**
+
+## **Connecting to Wireless Network:**
 
 $ wifi client start
 
