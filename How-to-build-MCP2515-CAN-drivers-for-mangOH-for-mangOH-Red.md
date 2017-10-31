@@ -18,10 +18,10 @@
         1. Run command:  `bitbake linux-yocto -c menuconfig`
         1. Enter `Networking Support`
         1. Enter `<M> CAN subsystem support`
-            * `<M> CAN Bus subsystem support`
-            * `<M> Raw CAN Protocol (raw access with CAN-ID filtering)`
-            * `<M> Broadcast Manager CAN Protocol (with content filtering)`
-            * `<M> CAN Gateway/Router (with netlink configuration)`
+            * `--- CAN Bus subsystem support`
+            * `<M>   Raw CAN Protocol (raw access with CAN-ID filtering)`
+            * `<M>   Broadcast Manager CAN Protocol (with content filtering)`
+            * `<M>   CAN Gateway/Router (with netlink configuration)`
 
          1. Enter `CAN Device Drivers`
             * `<M> Virtual Local CAN Interface (vcan)`
