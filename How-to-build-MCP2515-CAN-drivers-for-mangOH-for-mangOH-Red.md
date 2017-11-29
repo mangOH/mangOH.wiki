@@ -44,10 +44,12 @@
     1. FDT command: `fdt yocto_wp85.cwe`
 1. To use on mangOH IoT slot, run the following commands (make sure you have have installed mangOH system from github.com/mangoh prior to this):
 ```sh
+# Take IoT card out of reset
 echo 2 > /sys/class/gpio/export
 echo out  > /sys/class/gpio/gpio2/direction
 echo 1  > /sys/class/gpio/gpio2/value
 
+# Enable level shifter on the CAN IoT card
 echo 13 > /sys/class/gpio/export
 echo out  > /sys/class/gpio/gpio13/direction
 echo 1  > /sys/class/gpio/gpio13/value
