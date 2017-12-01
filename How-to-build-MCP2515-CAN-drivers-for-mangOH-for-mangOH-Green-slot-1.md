@@ -42,7 +42,7 @@
     1. Go to images directory:  `cd build_bin/tmp/deploy/images/swi-mdm9x15`
 1. Reflash new image with CAN driver module support to the target board
     1. FDT command: `fdt yocto_wp85.cwe`
-1. To use on mangOH slot 1 (middle  slot), run the following commands (make sure you have have installed mangOH system from github.com/mangoh prior to this):
+1. To use on mangOH slot 1 (middle  slot), run ssh root@192.168.2.2 and do the following commands (make sure you have have installed mangOH system from github.com/mangoh prior to this):
 ```sh
 echo 7 > /sys/class/gpio/export
 echo out  > /sys/class/gpio/gpio7/direction
