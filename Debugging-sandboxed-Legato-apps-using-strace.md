@@ -1,11 +1,11 @@
 # Debugging sandboxed Legato apps using strace
 
-Debugging sandboxed Legato apps with strace is a bit more complicated than debugging unsandboxed apps because strace has to execute within the sandbox.
+Debugging sandboxed Legato apps with `strace` is a bit more complicated than debugging unsandboxed apps because `strace` has to execute within the sandbox.
 
 
 ## Make strace available inside the sandbox
 
-There are two ways to make strace available within the sandbox.  One way involves changing the adef and reinstalling the app.  The other way involves dynamically manipulating the sandbox.
+There are two ways to make `strace` available within the sandbox.  One way involves changing the `.adef` and reinstalling the app.  The other way involves dynamically manipulating the sandbox.
 
 
 ### Dynamically manipulate the sandbox
@@ -15,7 +15,7 @@ This method is quicker, but doesn't persist through reboots so there is a bit of
 
 ### Modify the app to include strace
 
-Add a requires/file section to the `.adef` file to put strace into the sandbox.
+Add a requires/file section to the `.adef` file to put `strace` into the sandbox.
 
     requires:
     {
@@ -30,7 +30,7 @@ Now build and install the app.
 
 ## Running strace
 
-There are two main ways to run strace.  One is to have strace spawn a process and monitor it and the other is to attach strace to an existing process.
+There are two main ways to run `strace`.  One is to have strace spawn a process and monitor it and the other is to attach `strace` to an existing process.
 
 ### Spawn a process with strace
 
