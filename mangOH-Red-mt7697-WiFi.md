@@ -1,7 +1,8 @@
 # mangOH Red mt7697 WiFi using WPx5xx or WP76xx
 
 ## Build the MT7697 WiFi Firmware
-1. Download the the MediaTek LinkIt SDK version 4.3.0 from the [download page](https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/downloads)
+1. Download the the MediaTek LinkIt SDK version 4.3.0 from the [download page](https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/downloads) 
+1. Download the "SDK for GCC/IAR" under "SDK for Public Users"
 1. Extract the SDK: `7z x -oLinkIt_SDK_V4.3.0_public LinkIt_SDK_V4.3.0_public.7z`.  You may need to `sudo apt-get install p7zip-full` if you don't have `7z`.
 1. `cd LinkIt_SDK_V4.3.0_public`
 1. Clone the mangOH specific code for the mt7697: `git clone https://github.com/mangOH/MT7697_WiFi_BT_fw project/linkit7697_hdk/apps/MT7697_WiFi_BT_fw`
