@@ -1,16 +1,16 @@
 # mangOH Red mt7697 WiFi using WPx5xx or WP76xx
 
-## Build the MT7697 WiFi Firmware
+## Build the MT7697 WiFi Firmware (this is on a Linux Host)
 1. Browse to the table that shows the the MediaTek LinkIt SDK version 4.3.0 from the [download page](https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/downloads) 
 1. Download the "SDK for GCC/IAR" under "SDK for Public Users"
-1. Extract the SDK: `7z x -oLinkIt_SDK_V4.3.0_public LinkIt_SDK_V4.3.0_public.7z`.  You may need to `sudo apt-get install p7zip-full` if you don't have `7z`.
+1. Extract the SDK: `7zr x -LinkIt_SDK_V4.3.0_public LinkIt_SDK_V4.3.0_public.7z`.  You may need to `sudo apt-get install p7zip-full` if you don't have `7z`.
 1. `cd LinkIt_SDK_V4.3.0_public`
 1. Clone the mangOH specific code for the mt7697: `git clone https://github.com/mangOH/MT7697_WiFi_BT_fw project/linkit7697_hdk/apps/MT7697_WiFi_BT_fw`
 1. Apply an SDK patch for WiFi support: `patch -p1 < project/linkit7697_hdk/apps/MT7697_WiFi_BT_fw/mt7697wifi_for_SDK_4.3.0.patch`
 1. Apply an SDK patch for the flash part present on newer mangOH Red boards: `patch -p1 < project/linkit7697_hdk/apps/MT7697_WiFi_BT_fw/mangOH_Red_NOR_flash_replacement_for_SDK_4.3.0.patch`
 1. `./build.sh linkit7697_hdk MT7697_WiFi_BT_fw bl`
 
-## Program the MT7697 on the mangOH Red
+## Program the MT7697 on the mangOH Red (We are using a Windows machine for this)
 1. Download "MT76x7 FlashTool (Public version)" from the [MediaTek MT7697 downloads page](https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/downloads).  This document describes the use of the Windows version of the tool.
 1. Create a new folder and extract the flash tool zip file into it.
 1. Run `mt76x7-flash-tool.exe` from the newly created folder and observe that the program launches
