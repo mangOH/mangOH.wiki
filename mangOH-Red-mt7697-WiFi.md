@@ -35,6 +35,7 @@
 
 ## Install WP76xx Toolchain
 1. Download the 64-bit toolchain from [https://source.sierrawireless.com/resources/airprime/software/wp76xx/wp76xx-firmware-latest-release-components/](this page).  The version should correspond to the WP firmware release that was just installed above.
+1. On the Linux computer, run `chmod a+x poky-swi-ext-glibc-x86_64-meta-toolchain-swi-ext-armv7a-neon-toolchain-swi-ext-2.2.2.sh`
 1. On the Linux computer, run `sudo bash poky-swi-ext-glibc-x86_64-meta-toolchain-swi-ext-armv7a-neon-toolchain-swi-ext-2.2.2.sh`
 1. Choose `/opt/swi/y22-ext_SWI9X07Y_02.13.02.00` as the target directory for the toolchain (modify as necessary to match the firmware version you have downloaded)
 1. `cd /opt/swi`
@@ -84,3 +85,13 @@ All the following commands are executed on the Linux computer.
 1. Run the AT command `at!mapuart=17,1` to configure UART1 for use with mt7697 WiFi
 1. Press ctrl-x to exit
 1. Power cycle the mangOH Red
+
+## Make the WiFi init script executable
+1. chmod +x /etc/init.d/mtwifi
+
+## Configure WiFi SSID on the units
+1. config set dataConnectionService:/wifi/SSID <SSID of your WiFi> string
+1. config set dataConnectionService:/wifi/passphrase <password>  string
+1. config set dataConnectionService:/wifi/interface wlan1 string
+1. config set dataConnectionService:/wifi/wpaSupplicantDriver wext string
+1. config set dataConnectionService:/wifi/secProtocol 3 int
