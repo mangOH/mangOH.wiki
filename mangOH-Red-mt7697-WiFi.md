@@ -90,8 +90,8 @@ All the following commands are executed on the Linux computer.
 1. chmod +x /etc/init.d/mtwifi
 
 ## Configure WiFi SSID on the units
-1. config set dataConnectionService:/wifi/SSID <SSID of your WiFi> string
-1. config set dataConnectionService:/wifi/passphrase <password>  string
+1. config set dataConnectionService:/wifi/SSID "SSID of your WiFi" string
+1. config set dataConnectionService:/wifi/passphrase "password"  string
 1. config set dataConnectionService:/wifi/interface wlan1 string
 1. config set dataConnectionService:/wifi/wpaSupplicantDriver wext string
 1. config set dataConnectionService:/wifi/secProtocol 3 int
