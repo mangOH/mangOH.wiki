@@ -1,13 +1,14 @@
-1. Using the https://github.com/mangOH/mangOH/blob/master/README.md setup a mangOH Red board for development (another
-   useful resource is https://mangoh.io/mangoh-red-resources-getting-started) and push your code to the
-   board via update.
+1. Using the [mangOH README.md](https://github.com/mangOH/mangOH/blob/master/README.md), setup a mangOH Red board for
+   development (another useful resource is the
+   [mangOH Red Getting Started Guide](https://mangoh.io/mangoh-red-resources-getting-started)) and push your code to
+   the board via update.
 
-1. Purchase the CAN IoT card from:
-    https://mangoh.io/uploaded-documents/Buy/IoT%20Cards/CAN%20IoT%20Card/Talon-mangOH-CAN-Bus-Module-Brief-2018.pdf
-   and install it in the IoT slot.
+1. Purchase the
+   [Talon CAN IoT card](https://mangoh.io/uploaded-documents/Buy/IoT%20Cards/CAN%20IoT%20Card/Talon-mangOH-CAN-Bus-Module-Brief-2018.pdf)
+   from [Digi-Key](https://www.digikey.com/products/en?keywords=1788-1009) and install it in the IoT slot.
 
-1. To start the CAN driver the first time, run `ssh root@192.168.2.2` and save the following commands into a
-   shell script start_can.sh:
+1. To start the CAN driver the first time, run `ssh root@192.168.2.2` and save the following commands into a shell
+   script start_can.sh:
 ```sh
 cat > start_can.sh
 # It seems that taking the IoT card out of reset fails in the core
