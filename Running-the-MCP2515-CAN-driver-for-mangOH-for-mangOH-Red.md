@@ -1,9 +1,11 @@
 1. Using the https://github.com/mangOH/mangOH/blob/master/README.md setup a mangOH Red board for development (another
    useful resource is https://mangoh.io/mangoh-red-resources-getting-started) and push your code to the
    board via update.
+
 1. Purchase the CAN IoT card from:
     https://mangoh.io/uploaded-documents/Buy/IoT%20Cards/CAN%20IoT%20Card/Talon-mangOH-CAN-Bus-Module-Brief-2018.pdf
    and install it in the IoT slot.
+
 1. To start the CAN driver the first time, run `ssh root@192.168.2.2` and save the following commands into a
    shell script start_can.sh:
 ```sh
@@ -35,6 +37,6 @@ ip link set can0 type can bitrate 125000 triple-sampling on
 ifconfig can0 up
 ```
 
-For future runs one need only ssh into the board and run startup_can.sh.
+For future runs one need only ssh into the board and run start_can.sh.
 
 Follow the steps listed for industrial automation on 'https://github.com/mangOH/Demos' if you want to replicate the demo for Innovation Summit 2016. This demo uses Open CAN on top of Socket CAN.
