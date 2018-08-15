@@ -18,6 +18,7 @@ If you are using the mangOH VM, you can skip this entire section because the MT7
 ## Program the MT7697 on the mangOH Red
 1. Download "MT76x7 FlashTool (Public version)" from the [MediaTek MT7697 downloads page](https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/downloads).  There are both Windows and Linux versions of this tool.  If you are using the mangOH VM, the Linux version of this tool is already installed in `/home/mangOH/mt76x7-flash-tool-64_1.0.5`, so you can skip the installation instructions.
 1. Create a new folder and extract the flash tool zip file into it.
+1. Modify `config/flash-id-white-list.xml` to add this entry within the `<list></list>` element: `<item jedec_id="0xC2281600" name="MX25R3235F" total_size="0x400000"/>`.  Adding this line is necessary to allow the tool to program the flash on mangOH Red DV6 boards.
 1. Run `mt76x7-flash-tool.exe` from the newly created folder and observe that the program launches
 1. Put the power jumper in the position closer to the battery connector so that power is applied when the CF3 USB port is connected
 1. Set dip switches 1, 2, 3, 5, 6, 8 on SW401 to the up position and the remaining dip switches down
