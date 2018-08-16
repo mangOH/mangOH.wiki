@@ -19,10 +19,12 @@ If you are using the mangOH VM, you can skip this entire section because the MT7
 1. Download "MT76x7 FlashTool (Public version)" from the [MediaTek MT7697 downloads page](https://docs.labs.mediatek.com/resource/mt7687-mt7697/en/downloads).  There are both Windows and Linux versions of this tool.  If you are using the mangOH VM, the Linux version of this tool is already installed in `/home/mangOH/mt76x7-flash-tool-64_1.0.5`, so you can skip the installation instructions.
 1. Create a new folder and extract the flash tool zip file into it.
 1. Modify `config/flash-id-white-list.xml` to add this entry within the `<list></list>` element: `<item jedec_id="0xC2281600" name="MX25R3235F" total_size="0x400000"/>`.  Adding this line is necessary to allow the tool to program the flash on mangOH Red DV6 boards.
-1. Run `mt76x7-flash-tool.exe` from the newly created folder and observe that the program launches
+1. If you are using the Linux version, you will need to run `source env-setup.sh` from the tool's directory before attempting to run it in the same terminal.
+1. Run `mt76x7-flash-tool` from the newly created folder and observe that the program launches
 1. Put the power jumper in the position closer to the battery connector so that power is applied when the CF3 USB port is connected
 1. Set dip switches 1, 2, 3, 5, 6, 8 on SW401 to the up position and the remaining dip switches down
 1. Connect the console USB port of the mangOH Red to the computer running the flash tool.
+1. If you are using the mangOH VM, you need to map the USB device providing the UART into the VM.  This is done in VirtualBox by selecting *Devices > USB > FTDI FT230X Basic UART[1000]*
 1. Launch a terminal emulator program like Tera Term or Putty (Windows) or minicom (Linux) and connect to the newly created COM port with baud rate 115200, 8 bits data and no parity and 1 bit stop.
 1. Connect the CF3 USB port to the PC to apply power to the mangOH Red and observe that CCCCCCC... is visible in the terminal emulator.
 1. Close the terminal emulator program or ensure that the port is disconnected (File > Disconnect in Tera Term).
