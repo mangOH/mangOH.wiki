@@ -38,7 +38,7 @@ If you are using the mangOH VM, you can skip this entire section because the MT7
 There are a couple of patches to the Legato application framework that need to be applied in order enable support for multiple WiFi interfaces in the Legato wifi service.  If you're using the mangOH VM, these patches are already applied to your Legato working copy.  In the VM, the patches are in `/home/mangoh/Legato_Patches`.
 
 1. `cd ~`
-1. `git clone https://github.com/mangOH/Legato_patches/`
+1. `git clone https://github.com/mangOH/Legato_patches`
 1. `cd Legato_patches`
 1. Run `./apply_legato_patches.sh ~/legato_workspace/legato YY.MM.N` to apply the Legato patches provided by the mangOH team to the Legato workspace fetched previously.  Adjust the previous command to apply the patches relevant to the version of Legato that you are patching (e.g. 18.07.0).  Also make sure that there is a correspondingly named folder inside the Legato_patches folder.
 
