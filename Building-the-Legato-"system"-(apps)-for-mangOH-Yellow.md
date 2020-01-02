@@ -45,6 +45,10 @@ Now you're ready to build.  Change directory to the root of the mangOH directory
 
 `$ make yellow`
 
-To build without the Sierra Wireless Octave(tm) apps, set the `OCTAVE` environment variable to `0` when building.
+...Or, to build without the apps that provide support for Sierra Wireless Octave(tm), set the `OCTAVE` environment variable to `0` when building.
 
 `$ OCTAVE=0 make yellow`
+
+The built file will appear under `build/update_files`. It will have a name like `yellow.wp77xx.update`. To install it onto the mangOH's WP module via ssh over USB, use Legato's *update* tool.  E.g.,
+
+`$ update build/update_files/yellow.wp77xx.update`
